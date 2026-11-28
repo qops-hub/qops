@@ -1,0 +1,15 @@
+﻿{
+    "channel":  "main-3.x",
+    "source_branch":  "v3.1.6",
+    "version":  "3.1.6",
+    "commit":  "79e7aac5",
+    "source_commit":  "79e7aac5f8c86fc873104f0b513e802a1c02a5fb",
+    "pipeline":  9714,
+    "verified":  true,
+    "verified_on":  [
+                        "windows-x64",
+                        "linux-x64"
+                    ],
+    "built_utc":  "2026-11-28T20:36:03Z",
+    "audience":  "public"
+}
