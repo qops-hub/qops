@@ -1,0 +1,15 @@
+﻿{
+    "channel":  "staging",
+    "source_branch":  "staging",
+    "version":  "3.1.8-rc.6971",
+    "commit":  "307f051f",
+    "source_commit":  "307f051f07bc20c2f6bd88f77c7d7e33622823f6",
+    "pipeline":  9938,
+    "verified":  true,
+    "verified_on":  [
+                        "windows-x64",
+                        "linux-x64"
+                    ],
+    "built_utc":  "2026-12-05T01:52:32Z",
+    "audience":  "public"
+}
