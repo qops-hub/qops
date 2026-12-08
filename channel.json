@@ -1,0 +1,18 @@
+﻿{
+    "channel":  "staging-mcp",
+    "source_branch":  "staging-mcp",
+    "version":  "3.1.8-mcp.7051",
+    "commit":  "4947e8e2",
+    "source_commit":  "4947e8e2fba468f375c1561212398ac35c18c1d5",
+    "pipeline":  10021,
+    "verified":  true,
+    "verified_on":  [
+                        "windows-x64",
+                        "linux-x64"
+                    ],
+    "built_utc":  "2026-12-08T21:18:58Z",
+    "audience":  "company",
+    "allowed_companies":  [
+                              33
+                          ]
+}
