@@ -1,0 +1,18 @@
+﻿{
+    "channel":  "staging-cloud",
+    "source_branch":  "staging-cloud",
+    "version":  "3.1.9-cloud.8717",
+    "commit":  "1d80f4cb",
+    "source_commit":  "1d80f4cba90fed4d6585cf04e4f301438fe72e0c",
+    "pipeline":  12122,
+    "verified":  true,
+    "verified_on":  [
+                        "windows-x64",
+                        "linux-x64"
+                    ],
+    "built_utc":  "2026-12-29T17:39:52Z",
+    "audience":  "company",
+    "allowed_companies":  [
+                              33
+                          ]
+}
